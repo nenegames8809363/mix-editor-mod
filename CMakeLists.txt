@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.21)
 project(MixEditor VERSION 1.0.0)
 
-file(GLOB SOURCES src/*.cpp)
+file(GLOB_RECURSE SOURCES CONFIGURE_DEPENDS src/*.cpp)
 
 if (NOT DEFINED ENV{GEODE_SDK})
     message(FATAL_ERROR "Unable to find Geode SDK! Please define GEODE_SDK environment variable to point to Geode")
